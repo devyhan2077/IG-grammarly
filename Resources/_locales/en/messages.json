@@ -1,0 +1,10 @@
+{
+  "extension_name": {
+    "message": "IG Grammarly",
+    "description": "Extension name shown in Safari"
+  },
+  "extension_description": {
+    "message": "Real-time grammar checker for Instagram DMs, powered by AI.",
+    "description": "Extension description"
+  }
+}

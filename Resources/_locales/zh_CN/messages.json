@@ -1,0 +1,10 @@
+{
+  "extension_name": {
+    "message": "IG 语法检查器",
+    "description": "Safari 中显示的扩展名称"
+  },
+  "extension_description": {
+    "message": "基于 AI 的 Instagram 私信实时语法检查工具。",
+    "description": "扩展描述"
+  }
+}
